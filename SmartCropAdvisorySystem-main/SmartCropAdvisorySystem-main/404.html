@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriAI - Redirecting...</title>
+  <script>
+    (function () {
+      const seg = window.location.pathname.replace(/\/+$/, "").split("/").pop()?.toLowerCase();
+      const pageMap = { login: "login.html", register: "register.html", home: "home.html" };
+      const targetFile = pageMap[seg] || "index.html";
+      const parts = window.location.pathname.split("/").filter(Boolean);
+      const base =
+        window.location.hostname.endsWith(".github.io") && parts.length
+          ? `/${parts[0]}/`
+          : "./";
+      window.location.replace(`${base}${targetFile}`);
+    })();
+  </script>
+</head>
+<body style="font-family: Inter, sans-serif; display: flex; min-height: 100vh; align-items: center; justify-content: center; background: #fef9e7;">
+  <div style="text-align: center; padding: 2rem;">
+    <h2 style="color: #2a4d3e; margin-bottom: 0.75rem;">AgriAI - SmartCrop Advisory System</h2>
+    <p style="margin-bottom: 1rem; color: #525f7a;">Redirecting you to the application...</p>
+    <a href="./index.html" style="color: #e76f51; font-weight: 700;">Open AgriAI</a>
+  </div>
+</body>
+</html>
